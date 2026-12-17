@@ -1,0 +1,10 @@
+# Demoop
+
+> Confira o catálogo completo de produtos de limpeza da Demoop na nossa vitrine online.
+
+- Site: https://demoop.com.br/
+
+## Páginas
+
+- [Vitrine de demonstração](https://demoop.com.br/)
+- [Empresa](https://demoop.com.br/empresa)
