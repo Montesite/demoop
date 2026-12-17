@@ -1,24 +1,60 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Demoop - Produtos de Limpeza</title>
-    <meta name="description" content="10 anos oferecendo produtos e utensílios de limpeza nacionais e regionais. Atendemos varejo, empresas e pessoas físicas com qualidade e eficiência." />
-    <meta name="author" content="Demoop" />
-    <meta property="og:image" content="/og-image.png" />
-    <link rel="icon" href="/lovable-uploads/dabf577d-abec-4c2f-aab4-f1a1c600dc29.png" type="image/png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <title>Demonstração de Vitrine - Demoop</title>
+    <meta name="description" content="Confira o catálogo completo de produtos de limpeza da Demoop na nossa vitrine online." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://demoop.com.br/" />
+
+    <link rel="icon" type="image/png" href="/lovable-uploads/a921157f-49aa-4e04-92cd-d937582e909f.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/lovable-uploads/a921157f-49aa-4e04-92cd-d937582e909f.png" />
+    <link rel="shortcut icon" href="/lovable-uploads/a921157f-49aa-4e04-92cd-d937582e909f.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+    <meta name="theme-color" content="#6ba3a7" />
+
+    <link rel="stylesheet" href="/assets/index-VZCP1qsh.css" />
+    <link rel="stylesheet" href="/assets/custom.css" />
   <script async src="https://montesite.com.br/analytics.js" data-id="G-918V9CGY6S"></script>
 </head>
 
-  <body>
-    <div id="root"></div>
-    <!-- IMPORTANT: DO NOT REMOVE THIS SCRIPT TAG OR THIS VERY COMMENT! -->
-    <script src="https://cdn.gpteng.co/gptengineer.js" type="module"></script>
-    <script type="module" src="/src/main.tsx"></script>
+  <body class="vitrine-page">
+    <header class="vitrine-header transition-all duration-300 bg-white/95 backdrop-blur-sm">
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-20">
+          <a href="/empresa" class="flex items-center cursor-pointer hover:opacity-80 transition-opacity">
+            <img class="h-14 w-auto" src="/lovable-uploads/671adb8f-93ad-45df-9ce0-a218c26de753.png" alt="Demoop - Produtos de Limpeza" />
+          </a>
+          <nav class="hidden lg:flex space-x-8">
+            <a href="/" class="font-medium transition-colors text-demoop-teal font-semibold">Produtos</a>
+            <a href="/empresa#sobre" class="font-medium transition-colors text-gray-700 hover:text-demoop-teal">Sobre</a>
+            <a href="/empresa#servicos" class="text-gray-700 hover:text-demoop-teal transition-colors font-medium">Serviços</a>
+            <a href="/empresa#depoimentos" class="text-gray-700 hover:text-demoop-teal transition-colors font-medium">Depoimentos</a>
+            <a href="/empresa#contato" class="text-gray-700 hover:text-demoop-teal transition-colors font-medium">Contato</a>
+          </nav>
+          <div class="flex items-center space-x-4">
+            <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-700 hover:text-demoop-teal transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+          </div>
+        </div>
+        <nav id="mobile-menu" class="hidden lg:hidden absolute left-0 right-0 top-full bg-white/95 backdrop-blur-sm shadow-md pb-4 px-4 space-y-2">
+          <a href="/" class="block text-left font-medium text-demoop-teal py-1">Produtos</a>
+          <a href="/empresa#sobre" class="block text-left font-medium text-gray-700 hover:text-demoop-teal py-1">Sobre</a>
+          <a href="/empresa#servicos" class="block text-left font-medium text-gray-700 hover:text-demoop-teal py-1">Serviços</a>
+          <a href="/empresa#depoimentos" class="block text-left font-medium text-gray-700 hover:text-demoop-teal py-1">Depoimentos</a>
+          <a href="/empresa#contato" class="block text-left font-medium text-gray-700 hover:text-demoop-teal py-1">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <iframe class="vitrine-iframe" src="https://demoop.egestor.com.br/vitrine/" title="Vitrine de Produtos Demoop" loading="eager" allow="clipboard-write"></iframe>
+
+    <script src="/assets/custom.js"></script>
   </body>
 </html>
